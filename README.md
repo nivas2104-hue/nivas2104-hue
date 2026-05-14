@@ -85,14 +85,6 @@ Built a blockchain-based transaction batching solution on Ethereum.
 
 ---
 
-## Currently Learning
-
-- Backend Architecture
-- Security Engineering
-- Advanced Blockchain Concepts
-- Threat Detection Workflows
-- DSA & Problem Solving
-
 ---
 
 ## Connect With Me
